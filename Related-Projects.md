@@ -2,14 +2,13 @@ This wiki page lists some projects using Hyper in some capacity, mostly librarie
 
 While outdated/abandoned repos should be left in for archival purposes, the "Last updated" dates should be checked occasionally, and updated if needed, along with the "Accessed" dates. Dates are recorded for informational purposes only and are not necessarily representative of the development turnaround times for the projects or their authors.
 
-Lists are sorted alphabetically by project name. (RFC: Sort by author name?)
+Lists are sorted alphabetically by project name. (RFC: Sort by author name?) These lists were bootstrapped by searching Github repositories for `Cargo.toml` files containing `[dependencies.hyper]`. The descriptions were copied from the repos.
+
 
 Libraries/Frameworks
 =========
 Projects that are meant to be built as libraries and included as dependencies in other projects.
 
-This list was bootstrapped by searching Github repositories for `Cargo.toml` files containing `[dependencies.hyper]`.  
-Descriptions copied from the repos.
 
 - [PistonDevelopers/asset-store](https://github.com/PistonDevelopers/asset_store)  
 A unified method for easily reading and caching files over the filesystem and network.  
