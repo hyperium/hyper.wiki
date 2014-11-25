@@ -6,6 +6,8 @@ Lists are sorted alphabetically by project name. (RFC: Sort by author name?)
 
 Libraries/Frameworks
 =========
+Projects that are meant to be built as libraries and included as dependencies in other projects.
+
 This list was bootstrapped by searching Github repositories for `Cargo.toml` files containing `[dependencies.hyper]`.  
 Descriptions copied from the repos.
 
@@ -39,6 +41,8 @@ A Rust wrapper for the Github API.
 
 Binaries/Programs
 ========
+Projects that are meant to be built and run as standalone programs.
+
 (25/11/14) There were more several repos that fit this category but excluded because they appeared to be personal toy projects for their respective authors and not necessarily meant for public consumption. (RFC: Include anyways?)
 
 - [PistonDevelopers/redox](https://github.com/PistonDevelopers/redox)  
