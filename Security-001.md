@@ -1,0 +1,5 @@
+- Title: message splitting
+- Date: 2017-01-23
+- Affected Versions: <0.9.17, 0.10.0
+- Fixed versions: 0.9.18, 0.10.2
+- See more: http://seanmonstar.com/post/156314377323/hyper-security-vulnerability-message-splitting
